@@ -67,7 +67,7 @@ Self-loop kayıtlarının ham verideki iş anlamı ayrıca doğrulanmadan bunlar
 
 ### 3. Grafik özniteliklerinin çıkarılması
 
-graph kullanıl arak aşağıdaki öznitelikler hesaplanmıştır:
+igraph kullanılarak aşağıdaki öznitelikler hesaplanmıştır:
 
 | Öznitelik | Açıklama |
 |---|---|
@@ -134,7 +134,7 @@ Windows:
 
 ```powershell
 python -m venv .venv
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
